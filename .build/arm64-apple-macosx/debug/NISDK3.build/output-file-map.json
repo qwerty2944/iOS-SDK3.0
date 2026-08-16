@@ -1,0 +1,152 @@
+{
+  "": {
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/primary.swiftdeps"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/API/PenDelegate.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenDelegate.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenDelegate.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenDelegate~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenDelegate.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenDelegate.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/API/PenFinderDelegate.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinderDelegate.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinderDelegate.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinderDelegate~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinderDelegate.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinderDelegate.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/API/PenMessage.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenMessage.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenMessage.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenMessage~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenMessage.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenMessage.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Common/Global.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/Global.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/Global.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/Global~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/Global.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/Global.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/CMD.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CMD.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CMD.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CMD~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CMD.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CMD.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/NEnum.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/NEnum.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/NEnum.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/NEnum~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/NEnum.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/NEnum.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/PenAdvertisementStruct.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenAdvertisementStruct.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenAdvertisementStruct.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenAdvertisementStruct~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenAdvertisementStruct.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenAdvertisementStruct.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/PenSettingError.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenSettingError.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenSettingError.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenSettingError~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenSettingError.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenSettingError.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/ProfileError.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ProfileError.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ProfileError.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ProfileError~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ProfileError.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ProfileError.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/RequestStruct.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/RequestStruct.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/RequestStruct.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/RequestStruct~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/RequestStruct.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/RequestStruct.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Model/ResponseStruct.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ResponseStruct.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ResponseStruct.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ResponseStruct~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ResponseStruct.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ResponseStruct.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/PenController/PenCommParser.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenCommParser.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenCommParser.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenCommParser~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenCommParser.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenCommParser.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/PenController/PenController.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenController.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenController.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenController~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenController.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenController.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/PenController/PenFinder.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinder.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinder.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinder~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinder.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/PenFinder.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/CompressUtil.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CompressUtil.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CompressUtil.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CompressUtil~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CompressUtil.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/CompressUtil.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/DotFilter.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/DotFilter.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/DotFilter.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/DotFilter~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/DotFilter.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/DotFilter.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/ExtensionUtil.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ExtensionUtil.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ExtensionUtil.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ExtensionUtil~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ExtensionUtil.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/ExtensionUtil.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/FunctionUtil.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/FunctionUtil.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/FunctionUtil.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/FunctionUtil~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/FunctionUtil.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/FunctionUtil.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/KeyEncoder.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/KeyEncoder.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/KeyEncoder.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/KeyEncoder~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/KeyEncoder.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/KeyEncoder.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/MacColorSupport.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/MacColorSupport.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/MacColorSupport.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/MacColorSupport~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/MacColorSupport.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/MacColorSupport.dia"
+  },
+  "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/NISDK3/Classes/Util/N.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/N.d",
+    "object": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/N.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/N~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/N.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-jy-projects-gwangju/32836bd8-bdcd-46d9-bb10-7d8f3e8eaaa3/scratchpad/nisdk-fork/.build/arm64-apple-macosx/debug/NISDK3.build/N.dia"
+  }
+}

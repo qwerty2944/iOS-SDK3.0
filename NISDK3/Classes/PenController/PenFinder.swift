@@ -169,7 +169,8 @@ extension PenFinder: CBCentralManagerDelegate {
     }
     
     // Connect Fail
-    private func centralManager(_ central: CBCentralManager, didFailToConnect peripheral: CBPeripheral, error: Error?) throws {
+    /// :nodoc:
+    public func centralManager(_ central: CBCentralManager, didFailToConnect peripheral: CBPeripheral, error: Error?) {
         N.Log("Failed to connect to \(peripheral). (\(String(describing: error?.localizedDescription)))")
         self.delegate?.didFailToConnect(peripheral, error)
     }
